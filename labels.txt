@@ -1,0 +1,20 @@
+# Format:  display name | description the model compares the image to
+# Add or remove lines freely. More specific descriptions work better.
+Rod-shaped bacteria | a microscope image of rod-shaped bacteria
+Round bacteria (cocci) | a microscope image of round cocci bacteria in clusters
+Spiral bacteria | a microscope image of spiral shaped bacteria
+Yeast cells | a microscope image of budding yeast cells
+Diatom | a microscope image of a diatom
+Green algae | a microscope image of green algae
+Pollen grains | a microscope image of pollen grains
+Paramecium | a microscope image of a paramecium
+Fungal hyphae | a microscope image of fungal hyphae
+Plant cells | a microscope image of plant cells
+Empty field | a blurry empty microscope field of view
+Leaf | a photo of a plant leaf
+Flower | a photo of a flower
+Tree | a photo of a tree
+Cat | a photo of a cat
+Dog | a photo of a dog
+Bird | a photo of a bird
+Insect | a photo of an insect
